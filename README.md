@@ -1,7 +1,7 @@
-# Credit-Card-Financial-Dashboard
 # Credit Card Financial Analysis | Power BI
 
 An interactive Power BI dashboard exploring credit card financial performance, customer demographics and spending behaviour to identify key revenue drivers and business opportunities.
+
 
 ## Dashboard
 
